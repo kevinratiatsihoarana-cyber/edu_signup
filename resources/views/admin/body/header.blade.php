@@ -100,7 +100,7 @@
                             </li>
                             <li class="nav-item dropdown header-profile">
                                 <a class="nav-link" href="#" role="button" data-toggle="dropdown">
-                                    <img src="{{asset('backend/images/profile/education/pic1.jpg')}}" width="20" alt="">
+                                    <img src="{{asset('upload/admin_images/20241119060téléchargement.png')}}" width="20" alt="">
                                 </a>
                                 <div class="dropdown-menu dropdown-menu-right">
                                     <a href="{{url('/profile')}}" class="dropdown-item ai-icon">
